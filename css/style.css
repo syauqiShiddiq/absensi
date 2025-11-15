@@ -1,0 +1,46 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f9fafb;
+}
+
+.navbar-brand img {
+  height: 60px;
+}
+
+.btn-green {
+  background-color: #4e944f;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-green:hover {
+  background-color: #3d7d3e;
+}
+
+/* Navbar tambahan agar sesuai desain awal */
+.navbar {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.navbar .nav-link {
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #4e944f;
+}
+
+/* Footer agar lebih jelas dan tidak tampak “aneh” */
+footer {
+  background-color: #ffffff;
+  color: #555;
+  padding: 1rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+}
